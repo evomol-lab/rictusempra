@@ -1,0 +1,14 @@
+# Python 3.12
+PySide6>=6.7
+pyqtgraph>=0.13
+numpy
+scipy
+pandas
+rdkit>=2024.3
+torch            # CPU build is enough: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch_geometric
+pkasolver @ git+https://github.com/mayrf/pkasolver
+propka>=3.5
+pdb2pqr>=3.6
+scikit-learn     # calibration training only
+pyinstaller      # packaging only

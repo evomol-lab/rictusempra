@@ -1,0 +1,50 @@
+IUPAC candidates: 4134 (1099 polyprotic) -> using 300
+  10/300  0.8 min
+  20/300  1.8 min
+  30/300  2.3 min
+  40/300  3.3 min
+  50/300  4.1 min
+  60/300  4.7 min
+  70/300  5.6 min
+  80/300  6.1 min
+  90/300  6.2 min
+  100/300  6.3 min
+  110/300  6.4 min
+  120/300  6.4 min
+  130/300  6.5 min
+  140/300  6.7 min
+  150/300  6.7 min
+  160/300  6.8 min
+  170/300  6.9 min
+  180/300  6.9 min
+  190/300  7.0 min
+  200/300  7.1 min
+  210/300  7.1 min
+  220/300  7.1 min
+  230/300  7.2 min
+  240/300  7.2 min
+  250/300  7.2 min
+  260/300  7.3 min
+  270/300  7.3 min
+  280/300  7.4 min
+  290/300  7.5 min
+  300/300  7.5 min
+
+== all ==
+  seq   matched 444/468 MAE=1.12 RMSE=1.74 <1: 64% <2: 84%  extra(0-14)=393
+  net   matched 454/468 MAE=1.08 RMSE=1.72 <1: 67% <2: 85%  extra(0-14)=289
+  netx  matched 160/167 MAE=1.02 RMSE=1.53 <1: 64% <2: 89%  extra(0-14)=42
+
+== mono ==
+  seq   matched 147/150 MAE=0.84 RMSE=1.28 <1: 73% <2: 88%  extra(0-14)=236
+  net   matched 148/150 MAE=0.87 RMSE=1.38 <1: 75% <2: 89%  extra(0-14)=173
+
+== poly ==
+  seq   matched 297/318 MAE=1.27 RMSE=1.92 <1: 60% <2: 82%  extra(0-14)=157
+  net   matched 306/318 MAE=1.18 RMSE=1.86 <1: 64% <2: 83%  extra(0-14)=116
+  netx  matched 160/167 MAE=1.02 RMSE=1.53 <1: 64% <2: 89%  extra(0-14)=42
+
+== xtb_subset ==
+  seq   matched 159/167 MAE=1.23 RMSE=1.83 <1: 58% <2: 82%  extra(0-14)=90
+  net   matched 160/167 MAE=1.08 RMSE=1.74 <1: 65% <2: 86%  extra(0-14)=61
+  netx  matched 160/167 MAE=1.02 RMSE=1.53 <1: 64% <2: 89%  extra(0-14)=42

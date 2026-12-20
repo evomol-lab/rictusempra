@@ -1,0 +1,258 @@
+256 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+256 INFO: Python: 3.12.16
+277 INFO: Platform: Windows-11-10.0.26300-SP0
+277 INFO: Python environment: C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\torch_geometric\graphgym\contrib\layer\generalconv.py:4: UserWarning: Could not define global config object. Please install 'yacs' via 'pip install yacs' in order to use GraphGym
+  from torch_geometric.graphgym.config import cfg
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\torch_geometric\graphgym\model_builder.py:7: UserWarning: To use GraphGym, install 'pytorch_lightning' or 'lightning' via 'pip install pytorch_lightning' or 'pip install lightning'
+  from torch_geometric.graphgym.imports import LightningModule
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\PyInstaller\utils\hooks\__init__.py:665: UserWarning: 'torch_geometric.contrib' contains experimental code and is subject to change. Please use with caution.
+  __import__(name)
+10769 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Scripts\\pyinstaller.exe',
+ 'C:\\Users\\Administrador\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\python312.zip',
+ 'C:\\Users\\Administrador\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\DLLs',
+ 'C:\\Users\\Administrador\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib',
+ 'C:\\Users\\Administrador\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none',
+ 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv',
+ 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages',
+ 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app']
+11336 INFO: Appending 'datas' from .spec
+11379 INFO: checking Analysis
+11508 INFO: Building because excludes changed
+11508 INFO: Looking for Python shared library...
+11509 INFO: Using Python shared library: C:\Users\Administrador\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\python312.dll
+11509 INFO: Running Analysis Analysis-00.toc
+11509 INFO: Target bytecode optimization level: 0
+11509 INFO: Initializing module dependency graph...
+11511 INFO: Initializing module graph hook caches...
+11522 INFO: Analyzing modules for base_library.zip ...
+12723 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+13404 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+14235 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+14746 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+15075 INFO: Caching module dependency graph...
+15100 INFO: Analyzing C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\run_rictusempra.py
+15120 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+15219 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+15363 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+15391 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+15585 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+15587 INFO: SetuptoolsInfo: initializing cached setuptools info...
+18945 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+19077 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+19172 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+19737 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+20051 INFO: Processing standard module hook 'hook-psutil.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+20252 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+20448 INFO: Processing standard module hook 'hook-sqlite3.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+20886 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+20952 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21410 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21517 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21677 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21818 INFO: Processing standard module hook 'hook-pandas.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+24666 INFO: Processing standard module hook 'hook-zoneinfo.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+24777 INFO: Processing standard module hook 'hook-scipy.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+25893 INFO: Processing standard module hook 'hook-torch.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+2785 WARNING: Failed to collect submodules for 'torch.utils.tensorboard' because importing 'torch.utils.tensorboard' raised: ModuleNotFoundError: No module named 'tensorboard'
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\PyInstaller\utils\hooks\__init__.py:665: DeprecationWarning: `torch.distributed._sharding_spec` will be deprecated, use `torch.distributed._shard.sharding_spec` instead
+  __import__(name)
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\PyInstaller\utils\hooks\__init__.py:665: DeprecationWarning: `torch.distributed._sharded_tensor` will be deprecated, use `torch.distributed._shard.sharded_tensor` instead
+  __import__(name)
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\PyInstaller\utils\hooks\__init__.py:665: DeprecationWarning: `torch.distributed._shard.checkpoint` will be deprecated, use `torch.distributed.checkpoint` instead
+  __import__(name)
+41686 INFO: hook-torch: this torch build does not depend on MKL...
+42485 INFO: Processing standard module hook 'hook-matplotlib.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+43161 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+43406 INFO: Processing standard module hook 'hook-matplotlib.backend_bases.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+43778 INFO: Processing standard module hook 'hook-jinja2.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+44080 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+44150 INFO: Processing standard module hook 'hook-matplotlib.pyplot.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+44230 INFO: Processing standard module hook 'hook-matplotlib.figure.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+44627 INFO: Processing standard module hook 'hook-dateutil.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+45577 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+45582 INFO: Processing standard module hook 'hook-certifi.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+50525 INFO: Processing standard module hook 'hook-scipy.linalg.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+50608 INFO: Processing standard module hook 'hook-scipy.special._ufuncs.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+55766 INFO: Processing standard module hook 'hook-scipy.spatial._ckdtree.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+55911 INFO: Processing standard module hook 'hook-scipy.spatial.transform.rotation.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+56958 INFO: Processing standard module hook 'hook-scipy.stats._stats.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+57264 INFO: Processing standard module hook 'hook-scipy.sparse.csgraph.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+58449 INFO: Processing standard module hook 'hook-pandas.io.formats.style.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+62090 INFO: Processing standard module hook 'hook-pandas.plotting.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+63126 INFO: Processing standard module hook 'hook-pandas.io.clipboard.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+63193 INFO: Processing standard module hook 'hook-fsspec.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+63886 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+63886 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+63890 INFO: Processing standard module hook 'hook-setuptools.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+63898 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+63914 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+63915 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+63921 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+63921 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+64191 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+64192 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+64285 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+64285 INFO: Setuptools: 'importlib_metadata' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.importlib_metadata'!
+64298 INFO: Processing standard module hook 'hook-setuptools._vendor.importlib_metadata.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+64299 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+64300 INFO: Setuptools: 'zipp' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.zipp'!
+64976 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+64976 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+65210 INFO: Processing standard module hook 'hook-pkg_resources.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+65608 INFO: Processing pre-safe-import-module hook 'hook-platformdirs.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+65609 INFO: Setuptools: 'platformdirs' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.platformdirs'!
+65706 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+65706 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.wheel'!
+65832 INFO: Processing standard module hook 'hook-lxml.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+66253 INFO: Processing standard module hook 'hook-lxml.etree.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+67208 INFO: Processing standard module hook 'hook-scipy.io.matlab.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+67451 INFO: Processing pre-safe-import-module hook 'hook-win32com.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\pre_safe_import_module'
+70218 INFO: Processing standard module hook 'hook-urllib3.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+79560 INFO: Processing standard module hook 'hook-cloudpickle.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+88280 INFO: Processing standard module hook 'hook-scipy.special._ellip_harm_2.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+92120 INFO: Processing standard module hook 'hook-sklearn.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+92512 INFO: Processing standard module hook 'hook-sklearn.utils.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+92774 INFO: Processing standard module hook 'hook-narwhals.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+93864 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.numpy.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+93890 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.cupy.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+93898 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.torch.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+93919 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.dask.array.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+94098 INFO: Processing standard module hook 'hook-sklearn.metrics.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+100428 INFO: Processing standard module hook 'hook-sklearn.metrics.cluster.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+100473 INFO: Processing standard module hook 'hook-sklearn.metrics.pairwise.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+100570 INFO: Processing standard module hook 'hook-sklearn.cluster.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+100674 INFO: Processing standard module hook 'hook-sklearn.neighbors.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+100742 INFO: Processing standard module hook 'hook-sklearn.linear_model.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+101655 INFO: Processing pre-safe-import-module hook 'hook-tensorflow.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\pre_safe_import_module'
+103512 INFO: Processing standard module hook 'hook-PySide6.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+103709 INFO: Processing standard module hook 'hook-shiboken6.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+103802 INFO: Processing standard module hook 'hook-PySide6.QtNetwork.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+106387 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+108812 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+111234 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+127838 INFO: Processing standard module hook 'hook-pyqtgraph.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+755 WARNING: Failed to collect submodules for 'pyqtgraph.opengl' because importing 'pyqtgraph.opengl' raised: ModuleNotFoundError: No module named 'OpenGL'
+129062 INFO: hook-pyqtgraph: selected 'PySide6' as Qt bindings because hook for 'PySide6' has been run before.
+129086 INFO: Processing standard module hook 'hook-PySide6.QtSvg.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+129807 INFO: Processing standard module hook 'hook-PySide6.QtOpenGLWidgets.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+130543 INFO: Processing standard module hook 'hook-PySide6.QtTest.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+131587 INFO: Processing standard module hook 'hook-matplotlib.backends.backend_qtagg.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+131589 INFO: Processing standard module hook 'hook-matplotlib.backends.qt_compat.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+131589 INFO: hook-matplotlib.backends.qt_compat: selected 'PySide6' as Qt bindings because hook for 'PySide6' has been run before.
+132211 INFO: Processing standard module hook 'hook-PySide6.QtSvgWidgets.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+132993 INFO: Processing standard module hook 'hook-PySide6.QtWebEngineCore.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+135391 INFO: Processing standard module hook 'hook-PySide6.QtWebChannel.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+136055 INFO: Processing standard module hook 'hook-PySide6.QtWebEngineWidgets.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+136935 INFO: Processing standard module hook 'hook-PySide6.QtPrintSupport.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+137855 INFO: Analyzing hidden import 'pkasolver.legacy_gin'
+137856 INFO: Analyzing hidden import 'pkasolver.query'
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\svgutils\compose.py:379: SyntaxWarning: invalid escape sequence '\.'
+  m = re.match("([0-9]+\.?[0-9]*)([a-z]+)", measure)
+137878 INFO: Analyzing hidden import 'pkasolver.tests'
+137878 INFO: Analyzing hidden import 'pkasolver.tests.test_chem'
+137880 INFO: Analyzing hidden import 'pkasolver.tests.test_data_generation'
+137893 INFO: Analyzing hidden import 'pkasolver.tests.test_ml'
+137899 INFO: Analyzing hidden import 'pkasolver.tests.test_pkasolver'
+137899 INFO: Analyzing hidden import 'pkasolver.tests.test_query'
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\pkasolver\tests\test_query.py:1230: SyntaxWarning: invalid escape sequence '\c'
+  == "CC/C(=C(\c1ccc(I)cc1)c1ccc(OCC[NH+](C)C)cc1)c1ccccc1"
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\pkasolver\tests\test_query.py:1234: SyntaxWarning: invalid escape sequence '\c'
+  == "CC/C(=C(\c1ccc(I)cc1)c1ccc(OCCN(C)C)cc1)c1ccccc1"
+137921 INFO: Analyzing hidden import 'propka.__main__'
+137922 INFO: Analyzing hidden import 'pdb2pqr.__main__'
+137922 INFO: Analyzing hidden import 'pdb2pqr.ligand.topology'
+137923 INFO: Analyzing hidden import 'pdb2pqr.run'
+137924 INFO: Analyzing hidden import 'pdb2pqr.topology'
+137928 INFO: Analyzing hidden import 'torch_geometric.config_mixin'
+137942 INFO: Analyzing hidden import 'torch_geometric.contrib'
+137967 INFO: Analyzing hidden import 'torch_geometric.data.lightning'
+137980 INFO: Analyzing hidden import 'torch_geometric.datasets.particle'
+137983 INFO: Analyzing hidden import 'torch_geometric.graphgym'
+138071 INFO: Analyzing hidden import 'torch_geometric.graphgym.benchmark'
+138073 INFO: Analyzing hidden import 'torch_geometric.graphgym.utils.plot'
+138074 INFO: Analyzing hidden import 'torch_geometric.llm.models.qa_gen'
+138148 INFO: Analyzing hidden import 'torch_geometric.loader.ibmb_loader'
+138164 INFO: Analyzing hidden import 'torch_geometric.logging'
+138166 INFO: Analyzing hidden import 'torch_geometric.metrics'
+138182 INFO: Analyzing hidden import 'torch_geometric.nn.model_hub'
+138184 INFO: Analyzing hidden import 'torch_geometric.nn.models.graph_mixer'
+138188 INFO: Analyzing hidden import 'torch_geometric.nn.pool.decimation'
+138190 INFO: Analyzing hidden import 'torch_geometric.nn.to_hetero_module'
+138195 INFO: Analyzing hidden import 'torch_geometric.profile.profiler'
+138204 INFO: Analyzing hidden import 'torch_geometric.testing'
+138218 INFO: Analyzing hidden import 'torch_geometric.testing.distributed'
+138221 INFO: Analyzing hidden import 'torch_geometric.utils.cross_entropy'
+138223 INFO: Analyzing hidden import 'torch_geometric.utils.noise_scheduler'
+138224 INFO: Processing module hooks (post-graph stage)...
+139191 INFO: Processing standard module hook 'hook-lxml.isoschematron.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+139330 INFO: Processing standard module hook 'hook-sklearn.tree.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+143210 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+143211 INFO: Matplotlib backend selection method: automatic discovery of used backends
+143233 INFO: Discovered Matplotlib backend(s) via `matplotlib.use()` call in module 'sympy.testing.runtests': ['Agg', 'Agg']
+143233 INFO: The following Matplotlib backends were discovered by scanning for `matplotlib.use()` calls: ['Agg']. If your backend of choice is not in this list, either add a `matplotlib.use()` call to your code, or configure the backend collection via hook options (see: https://pyinstaller.org/en/stable/hooks-config.html#matplotlib-hooks).
+143950 INFO: Selected matplotlib backends: ['Agg']
+143950 INFO: Extra dists for selected matplotlib backends: []
+144221 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+145254 INFO: Processing standard module hook 'hook-PySide6.QtOpenGL.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+147297 INFO: Processing standard module hook 'hook-PySide6.QtPositioning.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+148798 INFO: Processing standard module hook 'hook-PySide6.QtQuick.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+150013 INFO: Processing standard module hook 'hook-PySide6.QtQml.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+154359 WARNING: QtLibraryInfo(PySide6): QML plugin binary 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PySide6\\qml\\Qt\\labs\\assetdownloader\\qmlassetdownloaderprivateplugin.dll' does not exist!
+180898 INFO: Processing standard module hook 'hook-PySide6.QtQuickWidgets.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+181781 WARNING: Hidden import "scipy.special._cdflib" not found!
+181804 INFO: Processing standard module hook 'hook-lxml.objectify.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+181805 INFO: Processing standard module hook 'hook-tzdata.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+182480 INFO: Performing binary vs. data reclassification (4823 entries)
+183145 INFO: Looking for ctypes DLLs
+183263 WARNING: Library nvcuda.dll required via ctypes not found
+183305 WARNING: Ignoring /usr/lib64/libgomp.so.1 imported from C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\torch\_inductor\codecache.py - only basenames are supported with ctypes imports!
+183539 INFO: Analyzing run-time hooks ...
+183562 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+183564 INFO: Including run-time hook 'pyi_rth_mplconfig.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+183565 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+183566 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+183572 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+183573 INFO: Including run-time hook 'pyi_rth_pkgres.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+183576 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+183577 INFO: Including run-time hook 'pyi_rth_pyqtgraph_multiprocess.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+183578 INFO: Including run-time hook 'pyi_rth_pyside6.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+183581 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+183706 INFO: Creating base_library.zip...
+183720 INFO: Looking for dynamic libraries
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\PyInstaller\building\build_main.py:227: DeprecationWarning: `torch.distributed._sharding_spec` will be deprecated, use `torch.distributed._shard.sharding_spec` instead
+  __import__(package)
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\PyInstaller\building\build_main.py:227: DeprecationWarning: `torch.distributed._sharded_tensor` will be deprecated, use `torch.distributed._shard.sharded_tensor` instead
+  __import__(package)
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\PyInstaller\building\build_main.py:227: DeprecationWarning: `torch.distributed._shard.checkpoint` will be deprecated, use `torch.distributed.checkpoint` instead
+  __import__(package)
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\torch_geometric\graphgym\contrib\layer\generalconv.py:4: UserWarning: Could not define global config object. Please install 'yacs' via 'pip install yacs' in order to use GraphGym
+  from torch_geometric.graphgym.config import cfg
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\torch_geometric\graphgym\model_builder.py:7: UserWarning: To use GraphGym, install 'pytorch_lightning' or 'lightning' via 'pip install pytorch_lightning' or 'pip install lightning'
+  from torch_geometric.graphgym.imports import LightningModule
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\PyInstaller\building\build_main.py:227: UserWarning: 'torch_geometric.contrib' contains experimental code and is subject to change. Please use with caution.
+  __import__(package)
+[warnings.py:112 - _showwarnmsg()] C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\svgutils\compose.py:379: SyntaxWarning: invalid escape sequence '\.'
+  m = re.match("([0-9]+\.?[0-9]*)([a-z]+)", measure)
+
+201164 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\shiboken6', 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\scipy.libs', 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\numpy.libs', 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\torch\\lib', 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\pandas.libs', 'C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\rdkit.libs']
+201164 INFO: Extra DLL search directories (PATH): ['C:\\Users\\Administrador\\Desktop\\RICTUSEMPRA\\rictusempra_app\\.venv\\Lib\\site-packages\\PySide6']
+208948 INFO: Warnings written to C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\build\rictusempra\warn-rictusempra.txt
+209358 INFO: Graph cross-reference written to C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\build\rictusempra\xref-rictusempra.html
+209568 INFO: checking PYZ
+209869 INFO: checking PKG
+209877 INFO: Bootloader C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+209877 INFO: checking EXE
+209885 INFO: checking PKG
+209887 INFO: Bootloader C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\run.exe
+209887 INFO: checking EXE
+209940 INFO: checking COLLECT
+210005 INFO: Removing dir C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\dist\Rictusempra
+211233 INFO: Building COLLECT COLLECT-00.toc
+218665 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+218775 INFO: Build complete! The results are available in: C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\dist

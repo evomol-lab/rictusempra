@@ -1,0 +1,115 @@
+train: 5834 pairs
+novartis: 274 pairs
+avlilumove: 123 pairs
+C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+  class acyl_sulfonamide       cationic=False n=    3 -> xtb 3
+  class acyl_sulfonamide       cationic=True  n=   38 -> xtb 38
+  class aliphatic_amine        cationic=False n=   37 -> xtb 37
+  class aliphatic_amine        cationic=True  n= 1754 -> xtb 160
+  class amidine                cationic=True  n=   91 -> xtb 91
+  class aniline                cationic=False n=    1 -> xtb 1
+  class aniline                cationic=True  n=  247 -> xtb 160
+  class azole_nh               cationic=False n=   17 -> xtb 17
+  class azole_nh               cationic=True  n=    5 -> xtb 5
+  class carboxylic_acid        cationic=False n=  903 -> xtb 160
+  class carboxylic_acid        cationic=True  n=   14 -> xtb 14
+  class enol                   cationic=False n=    6 -> xtb 6
+  class generic_acid           cationic=False n=  206 -> xtb 160
+  class generic_acid           cationic=True  n=   17 -> xtb 17
+  class generic_base           cationic=False n=    9 -> xtb 9
+  class generic_base           cationic=True  n=  170 -> xtb 160
+  class guanidine              cationic=True  n=  116 -> xtb 116
+  class hydrazine_hydroxylamine cationic=False n=   18 -> xtb 18
+  class hydrazine_hydroxylamine cationic=True  n=   51 -> xtb 51
+  class hydroxamic_acid        cationic=False n=   40 -> xtb 40
+  class hydroxamic_acid        cationic=True  n=    1 -> xtb 1
+  class imidazole              cationic=True  n=  239 -> xtb 160
+  class imide                  cationic=False n=   41 -> xtb 41
+  class imide                  cationic=True  n=    1 -> xtb 1
+  class imine                  cationic=False n=   14 -> xtb 14
+  class imine                  cationic=True  n=   36 -> xtb 36
+  class lactam_aromatic        cationic=False n=   67 -> xtb 67
+  class lactam_aromatic        cationic=True  n=   45 -> xtb 45
+  class phenol                 cationic=False n=  302 -> xtb 160
+  class phenol                 cationic=True  n=   92 -> xtb 92
+  class phosph_acid            cationic=False n=    6 -> xtb 6
+  class pyrazole               cationic=True  n=   27 -> xtb 27
+  class pyridine               cationic=False n=    4 -> xtb 4
+  class pyridine               cationic=True  n=  707 -> xtb 160
+  class sulfonamide            cationic=False n=  183 -> xtb 160
+  class sulfonamide            cationic=True  n=   92 -> xtb 92
+  class tetrazole              cationic=False n=   57 -> xtb 57
+  class tetrazole              cationic=True  n=    1 -> xtb 1
+  class thiazole_oxazole       cationic=True  n=   18 -> xtb 18
+  class thiol                  cationic=False n=   12 -> xtb 12
+  class thiol                  cationic=True  n=    1 -> xtb 1
+  class thiophenol             cationic=False n=   15 -> xtb 15
+  class thiophenol             cationic=True  n=    5 -> xtb 5
+  class triazole               cationic=False n=    3 -> xtb 3
+  class triazole               cationic=True  n=    4 -> xtb 4
+  class vinylogous_acid        cationic=False n=  103 -> xtb 103
+  class vinylogous_acid        cationic=True  n=   15 -> xtb 15
+GNN done in 197s
+xTB on 5835 unique species for 2960 pairs
+  100/5835  0.7 min  eta 39.1 min
+  200/5835  1.4 min  eta 38.4 min
+  300/5835  2.1 min  eta 39.0 min
+  400/5835  2.8 min  eta 37.5 min
+  500/5835  3.5 min  eta 37.1 min
+  600/5835  4.2 min  eta 37.0 min
+  700/5835  4.9 min  eta 36.1 min
+  800/5835  7.4 min  eta 46.6 min
+  900/5835  7.4 min  eta 40.6 min
+  1000/5835  7.4 min  eta 35.9 min
+[12:44:20] UFFTYPER: Unrecognized charge state for atom: 4
+  1100/5835  8.1 min  eta 35.0 min
+  1200/5835  8.8 min  eta 34.0 min
+  1300/5835  9.6 min  eta 33.4 min
+  1400/5835  10.3 min  eta 32.6 min
+  1500/5835  11.1 min  eta 32.0 min
+  1600/5835  11.7 min  eta 31.0 min
+  1700/5835  12.5 min  eta 30.4 min
+  1800/5835  13.2 min  eta 29.5 min
+  1900/5835  14.0 min  eta 29.1 min
+  2000/5835  16.7 min  eta 32.0 min
+  2100/5835  16.7 min  eta 29.7 min
+  2200/5835  16.7 min  eta 27.5 min
+  2300/5835  17.1 min  eta 26.3 min
+  2400/5835  18.4 min  eta 26.3 min
+  2500/5835  18.9 min  eta 25.2 min
+  2600/5835  19.6 min  eta 24.4 min
+  2700/5835  20.3 min  eta 23.5 min
+  2800/5835  21.0 min  eta 22.7 min
+  2900/5835  21.6 min  eta 21.9 min
+  3000/5835  22.1 min  eta 20.9 min
+  3100/5835  22.7 min  eta 20.1 min
+  3200/5835  23.5 min  eta 19.3 min
+  3300/5835  24.2 min  eta 18.6 min
+  3400/5835  24.8 min  eta 17.8 min
+  3500/5835  25.5 min  eta 17.0 min
+  3600/5835  26.2 min  eta 16.3 min
+  3700/5835  26.9 min  eta 15.5 min
+  3800/5835  27.6 min  eta 14.8 min
+  3900/5835  28.2 min  eta 14.0 min
+  4000/5835  28.9 min  eta 13.2 min
+  4100/5835  29.7 min  eta 12.6 min
+  4200/5835  30.3 min  eta 11.8 min
+  4300/5835  31.0 min  eta 11.1 min
+  4400/5835  33.0 min  eta 10.8 min
+  4500/5835  33.0 min  eta 9.8 min
+  4600/5835  33.1 min  eta 8.9 min
+  4700/5835  33.7 min  eta 8.1 min
+[13:10:17] UFFTYPER: Unrecognized charge state for atom: 6
+  4800/5835  34.3 min  eta 7.4 min
+  4900/5835  34.9 min  eta 6.7 min
+  5000/5835  35.5 min  eta 5.9 min
+  5100/5835  36.3 min  eta 5.2 min
+  5200/5835  37.5 min  eta 4.6 min
+  5300/5835  38.6 min  eta 3.9 min
+  5400/5835  39.6 min  eta 3.2 min
+  5500/5835  40.4 min  eta 2.5 min
+  5600/5835  41.2 min  eta 1.7 min
+  5700/5835  42.1 min  eta 1.0 min
+  5800/5835  42.9 min  eta 0.3 min
+wrote C:\Users\Administrador\Desktop\RICTUSEMPRA\rictusempra_app\data\pairs.pkl
