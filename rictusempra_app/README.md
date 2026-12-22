@@ -38,10 +38,10 @@ python3.12 -m venv .venv-web
 .venv-web/bin/python RictusempraGUI.py                                  # http://127.0.0.1:5070
 ```
 
-**Containers** (built from the repository root, which holds `Dockerfile` and `Apptainer.def`):
+**Containers**: the web version (without the Qt interface) is published on Docker Hub as [`evomol/rictusempra`](https://hub.docker.com/r/evomol/rictusempra) and works with Docker or Podman. To build it yourself, use the repository root, which holds `Dockerfile` and `Apptainer.def` (`DOCKERHUB.md` is the Docker Hub description):
 
 ```bash
-podman build -t docker.io/evomol/rictusempra:2.0.0 .                     # or docker build
+podman build -t docker.io/evomol/rictusempra:2.0.0 -t docker.io/evomol/rictusempra:latest .   # or docker build
 podman run --rm -p 5070:5070 docker.io/evomol/rictusempra:2.0.0          # web interface
 podman run --rm -p 5070:5070 -v "$PWD/rictusempra_jobs":/opt/rictusempra/rictusempra_jobs \
     docker.io/evomol/rictusempra:2.0.0                                   # keep jobs and the xTB cache

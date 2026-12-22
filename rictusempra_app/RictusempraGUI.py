@@ -145,9 +145,12 @@ def documentation():
 
 @app.route('/vendor/3Dmol-min.js')
 def vendor_3dmol():
-    # 3Dmol.js ships with the desktop version (gui/assets): the 3D viewer works offline.
-    return send_from_directory(os.path.join(APP_ROOT, 'rictusempra', 'gui', 'assets'), '3Dmol-min.js',
-                               mimetype='application/javascript')
+    # 3Dmol.js ships with the desktop version (gui/assets), so the 3D viewer works offline. The
+    # container image has no Qt interface and keeps the file in static/vendor/ instead.
+    for folder in (os.path.join(APP_ROOT, 'static', 'vendor'), os.path.join(APP_ROOT, 'rictusempra', 'gui', 'assets')):
+        if os.path.exists(os.path.join(folder, '3Dmol-min.js')):
+            return send_from_directory(folder, '3Dmol-min.js', mimetype='application/javascript')
+    abort(404)
 
 
 # ---------------------------------------------------------------- input helpers

@@ -1,8 +1,9 @@
 Bootstrap: docker
 From: docker.io/library/python:3.12-slim
 
-# Same pinned, CPU-only environment as the Dockerfile (see rictusempra_app/requirements-web.txt).
-# Build from the repository root:  apptainer build rictusempra.sif Apptainer.def
+# Same pinned, CPU-only environment as the Dockerfile (see rictusempra_app/requirements-web.txt);
+# web version only. Build from the repository root:  apptainer build rictusempra.sif Apptainer.def
+# (or from Docker Hub:  apptainer build rictusempra.sif docker://evomol/rictusempra:2.0.0)
 
 %labels
     Title Rictusempra
@@ -10,6 +11,7 @@ From: docker.io/library/python:3.12-slim
     Source https://github.com/evomol-lab/rictusempra
     Vendor EvoMol-Lab, BioME, UFRN
     License MIT
+    Version 2.0.0
 
 %help
     Rictusempra 2: microspecies, pKa and tautomers of small molecules, in water or in a protein pocket.
@@ -28,7 +30,6 @@ From: docker.io/library/python:3.12-slim
     pkasolver /tmp/pkasolver
     rictusempra_app/RictusempraGUI.py /opt/rictusempra/RictusempraGUI.py
     rictusempra_app/DOCUMENTATION.md /opt/rictusempra/DOCUMENTATION.md
-    rictusempra_app/README.md /opt/rictusempra/README.md
     rictusempra_app/rictusempra /opt/rictusempra/rictusempra
     rictusempra_app/templates /opt/rictusempra/templates
     rictusempra_app/static /opt/rictusempra/static
@@ -44,6 +45,10 @@ From: docker.io/library/python:3.12-slim
     /opt/venv/bin/pip install -r /opt/rictusempra/requirements-web.txt
     /opt/venv/bin/pip install --no-build-isolation --no-deps /tmp/pkasolver
     rm -rf /tmp/pkasolver
+    # Web version only: drop the Qt interface, keep its bundled 3Dmol.js for the web page.
+    mkdir -p /opt/rictusempra/static/vendor
+    mv /opt/rictusempra/rictusempra/gui/assets/3Dmol-min.js /opt/rictusempra/rictusempra/gui/assets/3Dmol-LICENSE.txt /opt/rictusempra/static/vendor/
+    rm -rf /opt/rictusempra/rictusempra/gui
     find /opt/rictusempra/rictusempra -name __pycache__ -prune -exec rm -rf {} +
     mkdir -p /opt/rictusempra/rictusempra_jobs
     chmod 777 /opt/rictusempra/rictusempra_jobs
