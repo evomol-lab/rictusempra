@@ -1,6 +1,6 @@
 # Rictusempra 2
 
-Standalone desktop app (PySide6/Qt) for predicting **microspecies distributions, coupled tautomerism/pKa and protonation states of small molecules**. It works in water (pH 0–14) or **inside a protein binding site** (PROPKA + an electrostatic/desolvation model). It succeeds the Streamlit app at <https://github.com/evomol-lab/rictusempra>.
+Standalone desktop app (PySide6/Qt) and web interface (Flask) for predicting **microspecies distributions, coupled tautomerism/pKa and protonation states of small molecules**. It works in water (pH 0–14) or **inside a protein binding site** (PROPKA + an electrostatic/desolvation model). It succeeds the Streamlit app at <https://github.com/evomol-lab/rictusempra>.
 
 ## What changed from v1
 
@@ -27,7 +27,45 @@ Standalone desktop app (PySide6/Qt) for predicting **microspecies distributions,
    - Coupled per-site protonation, tautomer fractions and logD.
 5. **Protein environment.** Each site receives ΔpKa = desolvation(burial) + Coulomb (residue charges at the chosen pH, ε depending on burial) + H-bond terms. PROPKA ligand-group shifts replace these where PROPKA recognises the group. The shift is applied to the network edges and the whole equilibrium is recomputed.
 
-## Install and run (development)
+## Web interface (Flask)
+
+`RictusempraGUI.py` is a web port of the desktop interface with the same functions: single molecule (SMILES, PubChem CID or file) or batch, GNN and GFN2-xTB layers, protein-pocket context, a pH cursor that drives every view (microspecies, charge and pI, sites, tautomers, network, table, 3D, logD, protein), and SDF / CSV / protonated-complex PDB exports. It follows the layout of the other EvoMol-Lab web tools (Sauron, SlytheRINs, The Room of Conformations): every calculation runs in its own subprocess and job folder, with progress, log and cancel, and `?job=<id>` reopens a result. It shares all of the calculation code (`rictusempra/core`, `predict`, `protein`, `pipeline.py`) with the desktop version; the web layer is `RictusempraGUI.py`, `rictusempra/web.py`, `templates/` and `static/`. It needs no Qt.
+
+```bash
+python3.12 -m venv .venv-web
+.venv-web/bin/pip install -r requirements-web.txt
+.venv-web/bin/pip install --no-build-isolation --no-deps ../pkasolver   # bundled copy with the trained models
+.venv-web/bin/python RictusempraGUI.py                                  # http://127.0.0.1:5070
+```
+
+**Containers** (built from the repository root, which holds `Dockerfile` and `Apptainer.def`):
+
+```bash
+podman build -t docker.io/evomol/rictusempra:2.0.0 .                     # or docker build
+podman run --rm -p 5070:5070 docker.io/evomol/rictusempra:2.0.0          # web interface
+podman run --rm -p 5070:5070 -v "$PWD/rictusempra_jobs":/opt/rictusempra/rictusempra_jobs \
+    docker.io/evomol/rictusempra:2.0.0                                   # keep jobs and the xTB cache
+podman run --rm -v "$PWD":/data -w /data docker.io/evomol/rictusempra:2.0.0 \
+    python -m rictusempra predict "NCC(=O)O" --ph 7.4 --sdf out.sdf      # command line
+apptainer build rictusempra.sif Apptainer.def                            # HPC clusters
+```
+
+**Behind a reverse proxy** (e.g. `http://server/rictusempra/`): the proxy removes the path and sends it in the `X-Forwarded-Prefix` header. With nginx:
+
+```nginx
+location /rictusempra/ {
+    proxy_pass http://127.0.0.1:5070/;            # the trailing slash removes /rictusempra
+    proxy_set_header X-Forwarded-Prefix /rictusempra;
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    client_max_body_size 100m;                    # PDB and batch uploads
+}
+```
+
+Settings (`RICTUSEMPRA_HOST`, `RICTUSEMPRA_PORT`, `RICTUSEMPRA_JOBS_DIR`, `RICTUSEMPRA_JOB_RETENTION_DAYS`, `RICTUSEMPRA_XTB`) are described in [DOCUMENTATION.md](DOCUMENTATION.md), which is also the Documentation tab of the web interface.
+
+## Install and run (development, desktop)
 
 ```powershell
 uv venv --python 3.12 .venv

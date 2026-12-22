@@ -1,0 +1,74 @@
+Bootstrap: docker
+From: docker.io/library/python:3.12-slim
+
+# Same pinned, CPU-only environment as the Dockerfile (see rictusempra_app/requirements-web.txt).
+# Build from the repository root:  apptainer build rictusempra.sif Apptainer.def
+
+%labels
+    Title Rictusempra
+    Description Microspecies, coupled tautomerism/pKa and protonation states of small molecules
+    Source https://github.com/evomol-lab/rictusempra
+    Vendor EvoMol-Lab, BioME, UFRN
+    License MIT
+
+%help
+    Rictusempra 2: microspecies, pKa and tautomers of small molecules, in water or in a protein pocket.
+
+    Web interface (http://localhost:5070). The image is read-only, so jobs (and the xTB cache)
+    go to a writable host directory bound to /opt/rictusempra/rictusempra_jobs:
+        mkdir -p rictusempra_jobs
+        apptainer run --bind rictusempra_jobs:/opt/rictusempra/rictusempra_jobs rictusempra.sif
+
+    Command line (results are written to the current directory):
+        apptainer run --app cli rictusempra.sif predict "NCC(=O)O" --ph 7.4 --sdf out.sdf
+        apptainer run --app cli rictusempra.sif pocket complex.pdb --ligand LIG:A:1 --pdb-out complex_H.pdb
+
+%files
+    rictusempra_app/requirements-web.txt /opt/rictusempra/requirements-web.txt
+    pkasolver /tmp/pkasolver
+    rictusempra_app/RictusempraGUI.py /opt/rictusempra/RictusempraGUI.py
+    rictusempra_app/DOCUMENTATION.md /opt/rictusempra/DOCUMENTATION.md
+    rictusempra_app/README.md /opt/rictusempra/README.md
+    rictusempra_app/rictusempra /opt/rictusempra/rictusempra
+    rictusempra_app/templates /opt/rictusempra/templates
+    rictusempra_app/static /opt/rictusempra/static
+    rictusempra_app/third_party/xtb-linux/xtb-dist/bin/xtb /opt/rictusempra/third_party/xtb-linux/xtb-dist/bin/xtb
+    rictusempra_app/third_party/xtb-linux/xtb-dist/share /opt/rictusempra/third_party/xtb-linux/xtb-dist/share
+    LICENSE /opt/rictusempra/LICENSE
+
+%post
+    export PIP_NO_CACHE_DIR=1 PIP_DISABLE_PIP_VERSION_CHECK=1
+    apt-get update && apt-get install -y --no-install-recommends libxrender1 libxext6
+    rm -rf /var/lib/apt/lists/*
+    python -m venv /opt/venv
+    /opt/venv/bin/pip install -r /opt/rictusempra/requirements-web.txt
+    /opt/venv/bin/pip install --no-build-isolation --no-deps /tmp/pkasolver
+    rm -rf /tmp/pkasolver
+    find /opt/rictusempra/rictusempra -name __pycache__ -prune -exec rm -rf {} +
+    mkdir -p /opt/rictusempra/rictusempra_jobs
+    chmod 777 /opt/rictusempra/rictusempra_jobs
+
+%environment
+    export PATH=/opt/venv/bin:$PATH
+    export LC_ALL=C.UTF-8
+    export PYTHONUNBUFFERED=1
+    export PYTHONDONTWRITEBYTECODE=1
+    export PYTHONPATH=/opt/rictusempra
+    export RICTUSEMPRA_HOST=0.0.0.0
+    export RICTUSEMPRA_PORT=5070
+    export RICTUSEMPRA_JOBS_DIR=/opt/rictusempra/rictusempra_jobs
+    export RICTUSEMPRA_XTB=/opt/rictusempra/third_party/xtb-linux/xtb-dist/bin/xtb
+    export XTBPATH=/opt/rictusempra/third_party/xtb-linux/xtb-dist/share/xtb
+    export LOCALAPPDATA=/opt/rictusempra/rictusempra_jobs
+    export OMP_STACKSIZE=1G
+
+%runscript
+    cd /opt/rictusempra
+    exec python RictusempraGUI.py "$@"
+
+%apprun cli
+    exec python -m rictusempra "$@"
+
+%apphelp cli
+    Rictusempra command line (predict | batch | pocket). Results are written to the current directory.
+        apptainer run --app cli rictusempra.sif predict "SMILES" --ph 7.4 [--xtb] [--sdf out.sdf] [--csv sweep.csv]

@@ -14,6 +14,8 @@ Developed by the [EvoMol-Lab](github.com/evomol-lab), [BioME](bioinfo.imd.ufrn.b
 
 > **Note:** The application's user interface (labels, charts, tables) is entirely in **English**. This documentation is also in English; only commit messages and pull request discussions for this project may be written in Portuguese.
 
+> **Rictusempra 2** (in [`rictusempra_app/`](rictusempra_app/)) replaces the sequential pkasolver path of this version with a coupled protomer × tautomer microstate network, adds GFN2-xTB, batch mode and a protein-pocket context. It has a **web interface** (Flask, `RictusempraGUI.py`, like Sauron, SlytheRINs and The Room of Conformations) and a **desktop interface** (Qt) over the same calculation code. See [`rictusempra_app/README.md`](rictusempra_app/README.md) and [`rictusempra_app/DOCUMENTATION.md`](rictusempra_app/DOCUMENTATION.md). The rest of this page describes version 1 (Streamlit).
+
 ---
 
 ## Core Features

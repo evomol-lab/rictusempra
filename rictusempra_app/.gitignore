@@ -1,4 +1,8 @@
-
 # PyInstaller build artifacts
 build/
 dist/
+
+# local environments and web-interface jobs
+.venv*/
+rictusempra_jobs/
+__pycache__/

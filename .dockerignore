@@ -1,0 +1,27 @@
+# Build context of Dockerfile / Apptainer.def (repository root): only rictusempra_app/ (web
+# interface + calculation package) and pkasolver/ are used.
+.git
+.devcontainer
+**/__pycache__
+**/*.pyc
+*.mol2
+*.sdf
+*.pkl
+*.png
+!rictusempra_app/static/*.png
+rictusempra_app/.venv*
+rictusempra_app/rictusempra_jobs
+rictusempra_app/build
+rictusempra_app/dist
+rictusempra_app/data
+rictusempra_app/reports
+rictusempra_app/tests
+rictusempra_app/scripts
+rictusempra_app/third_party/dl_3dmol
+rictusempra_app/third_party/dl_iupac
+rictusempra_app/third_party/dl_xtb
+rictusempra_app/third_party/xtb
+rictusempra_app/third_party/xtb-linux/*.tar.xz
+rictusempra_app/*.log
+pkasolver/notebooks
+pkasolver/docs
